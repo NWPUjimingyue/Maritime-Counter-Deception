@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Maritime-Counter-Deception: code for counter-deception in maritime surveillance with recursive active inference"
+authors:
+  - family-names: Ji
+    given-names: Mingyue
+  - family-names: Zhao
+    given-names: Dan
+  - family-names: Pan
+    given-names: Quan
+license: MIT
+repository-code: "https://github.com/NWPUjimingyue/Maritime-Counter-Deception"
+preferred-citation:
+  type: article
+  title: "Counter-Deception in Maritime Surveillance Using Recursive Active Inference with Model-Evidence Monitoring"
+  authors:
+    - family-names: Ji
+      given-names: Mingyue
+    - family-names: Zhao
+      given-names: Dan
+    - family-names: Pan
+      given-names: Quan
+  journal: "Expert Systems with Applications"
+  status: submitted
+  year: 2026

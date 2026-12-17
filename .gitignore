@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.cache/
+figures/
+tables/
+data/
+results/**/*.pkl
+results/**/*.npz
+results/**/*.json
+results/**/*.pt
+results/**/*.log
+!results/**/*.gz
