@@ -19,7 +19,7 @@ st = store('mainA')
 B8 = ['B0', 'DPP', 'MARL-B', 'B1', 'B2', 'B2-A', 'B2-MA', 'Q']
 T = table(st, 'A', ORDER, B8)
 SHOW = ['R1', 'R2', 'aleph', 'MARL', 'Hedge', 'Late', 'R1-FE', 'R2-Mix', 'R2-FE', 'R2-FE-C', 'R2-FE-CA']
-fig, axs = grid_fig(2, 2, h_panel=1.95, wspace=0.30, hspace=0.55, left=0.075, top=0.905)
+fig, axs = grid_fig(2, 2, h_panel=1.8, wspace=0.30, hspace=0.55, left=0.075, top=0.905)
 # (a)
 ax = axs[0, 0]
 pi = np.linspace(0, 1, 51)

@@ -28,7 +28,7 @@ def rows(b):
     return np.array([np.r_[row, s['nu']] for s in out[b] for row in s['theory']])
 
 
-fig, axs = grid_fig(2, 2, h_panel=1.95, wspace=0.26, hspace=0.55, left=0.075)
+fig, axs = grid_fig(2, 2, h_panel=1.8, wspace=0.26, hspace=0.55, left=0.075)
 # (a)
 ax = axs[0, 0]
 for d, off in (('R1', -0.12), ('R1-FE', 0.0), ('R2-FE', 0.12)):

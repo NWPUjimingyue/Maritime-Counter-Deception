@@ -12,7 +12,7 @@ from cfg import SEL, ORDER, BSPEC
 # 4. (d) dumbbell plot of the class mean of the interdiction rate over F0, DPP, F2, F2-WB, MARL-F and F2-Q in the discrete Scenario A
 #    and the kinematic Scenario B (kin_A.pkl, 300 episodes per cell).
 SA = store('mainA'); SN = store('N'); SS = store('shift')
-fig, axs = grid_fig(2, 2, h_panel=1.95, wspace=0.36, hspace=0.55, left=0.075)
+fig, axs = grid_fig(2, 2, h_panel=1.8, wspace=0.36, hspace=0.55, left=0.075)
 SHOW = ['aleph', 'MARL', 'Hedge', 'Late', 'R1-FE', 'R2-Mix', 'R2-FE', 'R2-FE-C', 'R2-FE-CA']
 # (a)
 ax = axs[0, 0]

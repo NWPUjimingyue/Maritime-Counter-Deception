@@ -22,7 +22,7 @@ Dd = pickle.load(open(f'{RES}/det_A.pkl', 'rb'))
 res, out = Dd['res'], Dd['out']
 COLS = ['t', 'b', 'D', 'C', 'Co', 'G', 'BC', 'drift', 'D1', 'cdom', 'lbar', 'r']
 Ra = ((1 - AUDIT_RHO) ** (-T) - 1) / 0.1
-fig, axs = grid_fig(2, 2, h_panel=1.95, wspace=0.26, hspace=0.55, left=0.075)
+fig, axs = grid_fig(2, 2, h_panel=1.8, wspace=0.26, hspace=0.55, left=0.075)
 # (a)
 ax = axs[0, 0]
 for b, ls in (('B0', '--'), ('B2', '-')):

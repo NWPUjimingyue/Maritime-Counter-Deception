@@ -3,3 +3,4 @@ scipy>=1.11
 matplotlib>=3.8
 numba>=0.59
 torch>=2.1        # AIS recurrent baselines only
+global-land-mask>=1.0

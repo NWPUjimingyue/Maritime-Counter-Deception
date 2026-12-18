@@ -45,7 +45,7 @@ python3 ais_prep.py && python3 ais_fit.py && python3 ais_eval.py \
   && python3 ais_extra.py && python3 ais_patrol.py && python3 fig_ais_m.py && python3 fig_ops_m.py
 ```
 
-`results/ais/` holds the fitted hyperparameters, the trained GRU weights and the summary results used in the paper. `fig_ops_m.py` draws the decision-support case of Fig. 10 (test switch 569, a 30-kn patrol and the certified alarm at alpha = 0.1).
+`results/ais/` holds the fitted hyperparameters, the trained GRU weights and the summary results used in the paper. `fig_ops_m.py` draws the situation display of Fig. 10 on the Kattegat chart (test switch 569, two 30-kn patrols and the certified alarm at alpha = 0.1); the coastline comes from the 1-km GLOBE land mask of the package `global-land-mask`.
 
 ## Map from scripts to the paper
 
