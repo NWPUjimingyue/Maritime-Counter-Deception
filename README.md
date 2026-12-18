@@ -30,7 +30,7 @@ bash code/run_all.sh          # every simulation, about two days on two CPU core
 
 Results are written to `results/sim/`. Hyperparameters are validated on the honest fleet and DPP only (`validate_m.py`, output `selected.json`), and the test runs reuse the selected values.
 
-## AIS validation (Section 5.6, Fig. 9, Table 6)
+## AIS validation and decision support (Sections 5.6 and 5.7, Figs. 9 and 10)
 
 The AIS data are the Kattegat records of the Danish Maritime Authority (1 January to 31 March 2019), in the processed form released with TrAISformer (Nguyen and Fablet). They are not redistributed here.
 
@@ -42,10 +42,10 @@ The AIS data are the Kattegat records of the Danish Maritime Authority (1 Januar
 cd code
 export PYTHONPATH=$(pwd)
 python3 ais_prep.py && python3 ais_fit.py && python3 ais_eval.py \
-  && python3 ais_extra.py && python3 ais_patrol.py && python3 fig_ais_m.py
+  && python3 ais_extra.py && python3 ais_patrol.py && python3 fig_ais_m.py && python3 fig_ops_m.py
 ```
 
-`results/ais/` holds the fitted hyperparameters, the trained GRU weights and the summary results used in the paper.
+`results/ais/` holds the fitted hyperparameters, the trained GRU weights and the summary results used in the paper. `fig_ops_m.py` draws the decision-support case of Fig. 10 (test switch 569, a 30-kn patrol and the certified alarm at alpha = 0.1).
 
 ## Map from scripts to the paper
 
@@ -62,7 +62,7 @@ python3 ais_prep.py && python3 ais_fit.py && python3 ais_eval.py \
 | `exp_rev3.py` | audit agreement, cross-play, commitment-check controls, epistemic test, MARL seeds, sensitivity (Figs. 6(d) and 7, Sections 5.4 and 5.5) |
 | `exp_cost.py` | time per decision (Section 5.5) |
 | `fig_*_m.py`, `make_tabA.py` | figures and the main table |
-| `ais_*.py` | AIS validation (Section 5.6) |
+| `ais_*.py`, `fig_ais_m.py`, `fig_ops_m.py` | AIS validation and decision support (Sections 5.6 and 5.7, Figs. 9 and 10) |
 
 ## Agent codes
 

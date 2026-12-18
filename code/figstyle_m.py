@@ -43,8 +43,8 @@ rcParams.update({
 PAL = dict(blue='#0072BD', orange='#D95319', gold='#B07D00', purple='#7E2F8E', red='#A2142F',
            black='#000000', grey='#595959', brown='#8C564B', navy='#1F3A93')
 
-# observers: (colour, marker, line style, label). Colour encodes the depth family (O1 orange, O2 fleet, commitment
-# check navy, proposed observer observer, baselines black, grey, brown, purple, gold); line style and marker the variant.
+# observers: (colour, marker, line style, label). Colour encodes the depth family (O1 orange, O2 blue, commitment
+# check navy, proposed observer red, baselines black, grey, brown, purple, gold); line style and marker the variant.
 OBS = {
     'R0': (PAL['grey'], 'v', (0, (1, 1.5)), 'O0'),
     'IPOMDP': (PAL['black'], 'x', (0, (4, 1.5)), 'I-POMDP'),
