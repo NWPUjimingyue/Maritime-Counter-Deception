@@ -34,7 +34,7 @@ for b, ls in (('B0', '--'), ('B2', '-')):
     ax.plot(np.arange(1, T + 1), np.median(lo, 0), color=c, lw=1.5, ls=ls, label='Median, %s' % l)
 ax.axhline(np.log(Ra), color=PAL['red'], lw=0.9, ls=(0, (1, 1.2)), label=r'Threshold $\ln R_\alpha$')
 ax.set_xlim(0.7, T + 0.3); ax.set_xticks(range(1, T + 1))
-ax.set_xlabel('Epoch $t$'); ax.set_ylabel(r'Audit log-odds $\ln R^a_t$')
+ax.set_xlabel('Epoch $t$'); ax.set_ylabel(r'Audit log-odds $\ln R^{\mathrm{a}}_t$')
 ax.set_ylim(-6, 8)
 ax.legend(loc='upper left', handlelength=1.8)
 # (b)

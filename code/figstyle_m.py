@@ -114,8 +114,18 @@ def med_iqr(ax, x, data, color, marker, ls, label=None, axis=0, lw=1.0, capsize=
     return m
 
 
+def _tex_aleph(fig):
+    """Draw the aleph of the aleph-IPOMDP label with the Computer Modern glyph used in the manuscript."""
+    import matplotlib.text as mtext
+    fig.canvas.draw()
+    for t in fig.findobj(mtext.Text):
+        if '\\aleph' in t.get_text():
+            t.set_math_fontfamily('cm')
+
+
 def save(fig, name, check=None):
     import os
+    _tex_aleph(fig)
     os.makedirs(FIG_OUT, exist_ok=True)
     os.makedirs(_CACHE, exist_ok=True)
     fig.savefig(f'{FIG_OUT}/{name}.pdf', bbox_inches='tight', pad_inches=0.01)
